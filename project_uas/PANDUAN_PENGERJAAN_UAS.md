@@ -188,18 +188,18 @@ Dikumpulkan dalam satu file **ZIP** sesuai format penamaan di LMS (wajib diungga
 ## 7. Checkpoint Pengerjaan UAS (Step-by-Step)
 
 ### Tahap 1 — Persiapan & Pemilihan Framework
-- [ ] **CP-1.1:** Baca `Sheet1` dari `Survei_Gaya_Belajar_IPS_IPK_NO_PII.xlsx`, verifikasi struktur kolom (`A` sampai `DL`), tipe data, dan jumlah baris awal.
-- [ ] **CP-1.2:** Tentukan framework yang dipilih untuk **Proyek A** dan **Proyek B** beserta alasan pemilihannya.
-- [ ] **CP-1.3:** Pisahkan dan pastikan kolom `A` (ID), `DB:DK` (IPS), dan framework lain tidak masuk ke fitur `X`.
+- [x] **CP-1.1:** Baca `Sheet1` dari `Survei_Gaya_Belajar_IPS_IPK_NO_PII.xlsx`, verifikasi struktur kolom (`A` sampai `DL`), tipe data, dan jumlah baris awal.
+- [x] **CP-1.2:** Tentukan framework yang dipilih untuk **Proyek A** dan **Proyek B** beserta alasan pemilihannya.
+- [x] **CP-1.3:** Pisahkan dan pastikan kolom `A` (ID), `DB:DK` (IPS), dan framework lain tidak masuk ke fitur `X`.
 
 ### Tahap 2 — Checkpoint Proyek A (Klasifikasi)
-- [ ] **CP-2.1 (EDA Awal & Validasi):** Cek missing/null, duplikasi baris/ID, nilai Likert di luar `1–5` atau opsi VARK invalid; buat tabel ringkasan temuan *sebelum cleaning*.
-- [ ] **CP-2.2 (Cleaning & Encoding):** Terapkan keputusan cleaning yang logis dan terdokumentasi; kodekan item menjadi fitur numerik (1–5 atau 64 fitur biner VARK); catat jumlah data *sesudah cleaning*.
-- [ ] **CP-2.3 (Skoring & Verifikasi Target `y`):** Hitung skor dimensi dan label `y` sesuai panduan framework; tampilkan bukti verifikasi perhitungan manual pada beberapa baris contoh. Simpan `Dataset_klasifikasi.csv`.
-- [ ] **CP-2.4 (EDA Distribusi Kelas):** Buat tabel frekuensi `y` dan grafik distribusi kelas; analisis ketimpangan kelas (mayoritas vs minoritas) dan dampaknya terhadap pemodelan.
-- [ ] **CP-2.5 (Split & Pipeline):** Lakukan `train_test_split` 80:20 (`random_state=42`, pertimbangkan `stratify=y`); buat pipeline preprocessing yang hanya di-`fit` pada `X_train`.
-- [ ] **CP-2.6 (Training & Evaluasi):** Latih **SVM** dan **Random Forest Classifier** pada split yang sama; bandingkan dengan baseline; hitung **Accuracy**, **Macro-F1**, **Confusion Matrix** di test set, dan analisis contoh salah klasifikasi + keterbatasan model.
-- [ ] **CP-2.7 (Ekspor Model A):** Simpan pipeline/model terbaik ke `Model_klasifikasi.joblib` dan uji *load* ulang untuk memastikan prediksi berjalan tanpa training ulang.
+- [x] **CP-2.1 (EDA Awal & Validasi):** Cek missing/null, duplikasi baris/ID, nilai Likert di luar `1–5` atau opsi VARK invalid; buat tabel ringkasan temuan *sebelum cleaning*.
+- [x] **CP-2.2 (Cleaning & Encoding):** Terapkan keputusan cleaning yang logis dan terdokumentasi; kodekan item menjadi fitur numerik (1–5 atau 64 fitur biner VARK); catat jumlah data *sesudah cleaning*.
+- [x] **CP-2.3 (Skoring & Verifikasi Target `y`):** Hitung skor dimensi dan label `y` sesuai panduan framework; tampilkan bukti verifikasi perhitungan manual pada beberapa baris contoh. Simpan `Dataset_klasifikasi.csv`.
+- [x] **CP-2.4 (EDA Distribusi Kelas):** Buat tabel frekuensi `y` dan grafik distribusi kelas; analisis ketimpangan kelas (mayoritas vs minoritas) dan dampaknya terhadap pemodelan.
+- [x] **CP-2.5 (Split & Pipeline):** Lakukan `train_test_split` 80:20 (`random_state=42`, pertimbangkan `stratify=y`); buat pipeline preprocessing yang hanya di-`fit` pada `X_train`.
+- [x] **CP-2.6 (Training & Evaluasi):** Latih **SVM** dan **Random Forest Classifier** pada split yang sama; bandingkan dengan baseline; hitung **Accuracy**, **Macro-F1**, **Confusion Matrix** di test set, dan analisis contoh salah klasifikasi + keterbatasan model.
+- [x] **CP-2.7 (Ekspor Model A):** Simpan pipeline/model terbaik ke `Model_klasifikasi.joblib` dan uji *load* ulang untuk memastikan prediksi berjalan tanpa training ulang.
 
 ### Tahap 3 — Checkpoint Proyek B (Regresi IPK)
 - [ ] **CP-3.1 (EDA Awal & Validasi IPK):** Cek missing/null, duplikasi, validitas respons survei, nilai IPK di luar rentang `0–4`, dan nilai IPK `0` (asli vs missing code); catat kondisi *sebelum cleaning*.
