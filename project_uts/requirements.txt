@@ -1,0 +1,20 @@
+# Core data analysis
+pandas>=2.0,<3
+numpy>=1.24,<3
+
+# Excel input/output
+openpyxl>=3.1,<4
+
+# Visualization and EDA
+matplotlib>=3.7,<4
+seaborn>=0.13,<1
+scipy>=1.10,<2
+
+# Notebook execution and reproducibility
+jupyterlab>=4,<5
+notebook>=7,<8
+ipykernel>=6,<7
+nbconvert>=7,<8
+
+# Report generation used later if needed
+reportlab>=4,<5

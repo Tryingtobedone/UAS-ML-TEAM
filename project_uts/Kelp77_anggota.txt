@@ -1,0 +1,11 @@
+DAFTAR ANGGOTA DAN PEMBAGIAN TUGAS
+
+Anggota 1
+Nama: Rapha Shalom Parapat
+NPM: 240712999
+Pembagian tugas: Pengerjaan Notebook dan Dataset Processing
+
+Anggota 2
+Nama: Ivander Wilson Wijaya
+NPM: 240712930
+Pembagian tugas: Pengerjaan Notebook dan Dokumentasi
