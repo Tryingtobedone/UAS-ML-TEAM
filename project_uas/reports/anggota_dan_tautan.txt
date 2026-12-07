@@ -1,0 +1,22 @@
+DAFTAR ANGGOTA, PEMBAGIAN TUGAS, DAN TAUTAN PROYEK UAS
+Kelompok: 77
+Mata Kuliah: Pembelajaran Mesin (Gasal 2026/2027)
+
+1. ANGGOTA KELOMPOK & PEMBAGIAN TUGAS
+Anggota 1
+Nama            : Rapha Shalom Parapat
+NPM             : 240712999
+Pembagian Tugas : [Isi pembagian tugas UAS, misal: Proyek A Klasifikasi, EDA, Training Model, Laporan]
+
+Anggota 2
+Nama            : Ivander Wilson Wijaya
+NPM             : 240712930
+Pembagian Tugas : [Isi pembagian tugas UAS, misal: Proyek B Regresi IPK, Aplikasi Streamlit, Laporan]
+
+2. TAUTAN PROYEK
+Repository Kode (GitHub) : [https://github.com/...]
+Aplikasi Streamlit       : [https://....streamlit.app]
+
+3. RINGKASAN FRAMEWORK TERPILIH
+- Proyek A (Klasifikasi) : [VARK / Kolb / Felder-Silverman / Honey-Mumford]
+- Proyek B (Regresi IPK) : [VARK / Kolb / Felder-Silverman / Honey-Mumford]

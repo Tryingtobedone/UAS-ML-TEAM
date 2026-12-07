@@ -1,0 +1,15 @@
+# Virtual environments
+.venv/
+.venv_wsl/
+venv/
+env/
+
+# Python & Jupyter
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# OS & Editor
+.DS_Store
+Thumbs.db
+.vscode/
