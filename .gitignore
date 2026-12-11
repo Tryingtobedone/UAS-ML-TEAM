@@ -13,3 +13,31 @@ __pycache__/
 .DS_Store
 Thumbs.db
 .vscode/
+
+# Environment and secrets
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+**/.ipynb_checkpoints/
+
+# Raw survey datasets - keep local
+project_uas/dataset/raw/*.xlsx
+project_uts/dataset/raw/*.xlsx#
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Temporary files
+*.log
+*.tmp
+.DS_Store
+Thumbs.db
+
+
+# Raw survey datasets - keep local
+project_uts/dataset/raw/*.xlsx
